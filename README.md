@@ -4,7 +4,6 @@
 
 수학과 통계를 전공했고, 데이터를 모으고 다듬어 실제 서비스에 연결하는 일을 합니다.
 
-<a href="https://velog.io/@seokkies/posts"><img src="https://img.shields.io/badge/velog-seokkies-20C997?style=flat-square&logo=velog&logoColor=white" alt="velog"></a>
 
 </div>
 
