@@ -32,7 +32,7 @@
 ---
 
 ### 🏕 Campers: 캠핑 스타일 진단과 캠핑장 추천 서비스
-> **2024.06 ~ 2024.08** &nbsp;·&nbsp; 4인 팀 &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/DE30-final-1)
+> **2024.06 ~ 2024.08** &nbsp;·&nbsp; 4인 팀 &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/campers)
 
 사용자의 답변으로 캠핑 스타일을 예측하고, 키워드 유사도로 캠핑장을 추천하는 웹 서비스입니다.
 
@@ -46,7 +46,7 @@
 ---
 
 ### 🌳 TalentTree: 포트폴리오 작성 웹 서비스
-> **2024.05 ~ 2024.06** &nbsp;·&nbsp; 4인 팀 &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/DE30-3nd-3)
+> **2024.05 ~ 2024.06** &nbsp;·&nbsp; 4인 팀 &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/talenttree)
 
 경력, 학력, 자격증, 프로젝트를 등록하면 개인 포트폴리오 페이지를 만들어 주는 서비스입니다.
 
@@ -60,7 +60,7 @@
 ---
 
 ### 🎧 Spotify 데이터 파이프라인
-> **2024.05** &nbsp;·&nbsp; 5인 팀 &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/DE30-2nd-2)
+> **2024.05** &nbsp;·&nbsp; 5인 팀 &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/spotify-data-pipeline)
 
 Spotify API로 플레이리스트를 주기적으로 수집해 HDFS에 저장하고, 곡이 Top 20에 드는지 분류했습니다.
 
