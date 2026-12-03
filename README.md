@@ -14,6 +14,13 @@
 
 ## 프로젝트
 
+### 설비 고장 예측 데이터 분석 (진행 중)
+2026.11 ~ · [저장소](https://github.com/seokkies/data-analysis-04)
+
+프레스, 유압, 열처리, C-MAPSS 같은 제조 센서 데이터로 결측치와 이상치를 탐지하는 실습을 하고 있습니다. 고장 예측 모델은 앞으로 이 저장소에 추가할 예정입니다.
+
+`Python` `pandas` `NumPy`
+
 ### Campers: 캠핑 스타일 진단과 캠핑장 추천 서비스
 2024.06 ~ 2024.08 · 4인 팀 · [저장소](https://github.com/seokkies/DE30-final-1)
 
@@ -25,16 +32,6 @@
 - 배포 후 인증이 유지되지 않는 문제가 생겼습니다. 브라우저 요청과 서버 로그를 대조해 CORS와 쿠키 전달 설정을 점검하고 해결했습니다.
 
 `Spring Boot` `JPA` `Spring Security` `JWT` `React` `AWS S3`
-
-### Heart Disease Prediction: 심장질환 분류 모델 비교
-대학 데이터마이닝 과제 · 3인 팀(조장) · [저장소](https://github.com/seokkies/Heart_Disease_Prediction)
-
-심장질환 데이터(918건)로 SVM, Random Forest, Boosting을 만들어 비교했습니다.
-
-- 맡은 일: 탐색적 분석, 시각화, Random Forest 모델과 10-fold 교차검증 튜닝
-- 결과: Random Forest AUC 0.893. 최종적으로는 그리드 서치로 튜닝한 Boosting이 AUC 0.946으로 가장 좋았습니다.
-
-`R` `randomForest` `gbm` `caret` `ROC/AUC`
 
 ### TalentTree: 포트폴리오 작성 웹 서비스
 2024.05 ~ 2024.06 · 4인 팀 · [저장소](https://github.com/seokkies/DE30-3nd-3)
@@ -58,20 +55,24 @@ Spotify API로 플레이리스트를 주기적으로 수집해 HDFS에 저장하
 
 `Kafka` `Spark Streaming` `HDFS` `Flask` `XGBoost`
 
-### 설비 고장 예측 데이터 분석 (진행 중)
-2026.11 ~ · [저장소](https://github.com/seokkies/data-analysis-04)
+### Heart Disease Prediction: 심장질환 분류 모델 비교
+대학 데이터마이닝 과제 · 3인 팀(조장) · [저장소](https://github.com/seokkies/Heart_Disease_Prediction)
 
-프레스, 유압, 열처리, C-MAPSS 같은 제조 센서 데이터로 결측치와 이상치를 탐지하는 실습을 하고 있습니다. 고장 예측 모델은 앞으로 이 저장소에 추가할 예정입니다.
+심장질환 데이터(918건)로 SVM, Random Forest, Boosting을 만들어 비교했습니다.
 
-`Python` `pandas` `NumPy`
+- 맡은 일: 탐색적 분석, 시각화, Random Forest 모델과 10-fold 교차검증 튜닝
+- 결과: Random Forest AUC 0.893. 최종적으로는 그리드 서치로 튜닝한 Boosting이 AUC 0.946으로 가장 좋았습니다.
+
+`R` `randomForest` `gbm` `caret` `ROC/AUC`
 
 ## 경력과 학력
 
-- **한국마사회 구리지사**, IT 관리 (2016 ~ 2023)
+- **한국마사회 구리지사**, IT 관리 (2018 ~ 2023)
   - 자율발매기 유지보수, 네트워크와 IT 자산 관리, 장애 대응을 맡았습니다.
   - 고객 이용 개선에 기여한 공로로 회장 표창을 받았습니다.
 - **플레이데이터**, 빅데이터 기반 지능형 SW 및 MLOps 개발자 과정 수료 (2024, 960시간)
 - **숭실대학교**, 수학과 졸업, 정보통계·보험수리학 복수전공 (2024)
+- **포스코인재창조원**, 설비고장을 예측하는 데이터분석 (2026.11 ~ 진행중)
 
 ## 자격
 
