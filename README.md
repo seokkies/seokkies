@@ -100,4 +100,4 @@ Spotify API로 플레이리스트를 주기적으로 수집해 HDFS에 저장하
 
 ## 📜 자격
 
-![SQLD](https://img.shields.io/badge/SQLD-0A66C2?style=for-the-badge) ![ADsP](https://img.shields.io/badge/ADsP-0A66C2?style=for-the-badge) ![사회조사분석사 2급](https://img.shields.io/badge/사회조사분석사%202급-0A66C2?style=for-the-badge)
+![SQLD](https://img.shields.io/badge/SQLD-0A66C2?style=for-the-badge) ![ADsP](https://img.shields.io/badge/ADsP-0A66C2?style=for-the-badge) ![사회조사분석사 2급](https://img.shields.io/badge/사회조사분석사%202급-0A66C2?style=for-the-badge) ![빅데이터분석기사](https://img.shields.io/badge/빅데이터분석기사-0A66C2?style=for-the-badge)
