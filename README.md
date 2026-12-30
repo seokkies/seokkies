@@ -26,12 +26,55 @@
 
 ## 📂 프로젝트
 
-### 🏭 설비 고장 예측 데이터 분석 <sup>`진행 중`</sup>
-> **2026.11 ~** &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/data-analysis-04)
+### 🏭 Casting Defect Prediction: 주조 불량 예측과 경보
+> 개인 프로젝트 &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/casting-defect-prediction)
 
-프레스, 유압, 열처리, C-MAPSS 같은 제조 센서 데이터로 결측치와 이상치 처리부터 시계열 분석, 이상탐지까지 실습하고 있습니다. 고장이 임박했는지는 Random Forest로 분류하고, 남은 수명(RUL)은 선형회귀로 예측해 봤습니다.
+주조 공정 기록 73,612건으로 제품이 불량일 확률을 예측하고, 위험하면 경보를 띄웁니다.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+- 단순한 모델 넷과 비교해 LightGBM을 골랐고, 불량을 놓치는 비용을 오경보의 10배로 가정해 경보 기준을 정했습니다.
+- 설비 대신 시뮬레이터로 데이터를 흘려 보내 수집, 예측, 화면 표시까지 이었습니다.
+- **결과:** 마지막 14일의 불량 472건 중 388건(82%)에 경보가 울렸습니다. 전체 경보 중 실제 불량은 55%였습니다.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-59666C?style=flat-square) ![TimescaleDB](https://img.shields.io/badge/TimescaleDB-FDB515?style=flat-square&logo=timescale&logoColor=black) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+
+---
+
+### 🔥 Furnace Insight: 고로 센서 점검과 쇳물 규소 추정
+> **2026.12** &nbsp;·&nbsp; 개인 프로젝트 &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/furnace-insight)
+
+고로(쇳물을 만드는 로)의 센서 기록으로 쇳물 속 규소 함량을 추정하고, 믿기 어려운 추정은 보류합니다.
+
+- 센서 기록을 시간별로 판정하고, 추정을 보류할 때 함께 확인할 센서를 적었습니다.
+- 추정의 평균 오차는 0.0839%p로, 늘 중앙값만 답할 때의 0.0908%p보다 조금 작았습니다.
+- **결과:** 시료 6,221건 중 781건(12.6%)을 보류했습니다. 보류하지 않은 추정도 맞다는 보장은 없습니다.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-59666C?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+---
+
+### ⚙️ Bearing Failure Signs: 베어링 고장 전 진동 변화 분석
+> **2026.12** &nbsp;·&nbsp; 개인 프로젝트 &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/bearing-failure-signs)
+
+베어링이 고장 날 때까지 돌린 NASA 공개 진동 기록으로, 손으로 미리 느낄 수 있었는지 따져 봤습니다.
+
+- 진동이 시험 초반의 2배 이상으로 올라 30분 이상 이어지면 느낄 만한 변화로 봤습니다. 2배는 직접 정한 값입니다.
+- 같은 축의 건강한 베어링보다 먼저 변했는지를 설정 10가지로 판정했습니다.
+- **결과:** 고장 베어링 넷 중 미리 느낄 수 있었다고 확정한 것은 없습니다. 하나는 "없었다"였고, 나머지 셋은 센서나 설정에 따라 갈렸습니다.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+
+---
+
+### 🧪 Tennessee Eastman: 현장을 반영하는 데이터 분석
+> **2026.12** &nbsp;·&nbsp; 5인 팀(대표) &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/tennessee-eastman-analysis)
+
+화학 공정 시뮬레이터로 모의 공장을 돌려, 8시간 안에 멈출지 예측했습니다.
+
+- **맡은 일:** 모의 운전 4,823회 기록 생성, 정지 예측 모델 학습, 튄 값과 훼손된 기록이 예측에 주는 영향 실험
+- 로지스틱 회귀와 LightGBM의 성적이 차이가 없어 더 단순한 로지스틱 회귀를 썼습니다.
+- **팀 결과:** 모의 공장의 정지 177회 중 168회(94.9%)는 멈추기 8~4시간 전에 경보가 켜져 있었습니다. 압력 문턱만 써도 91.5%였습니다.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-59666C?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
