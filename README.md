@@ -27,7 +27,7 @@
 ## 📂 프로젝트
 
 ### 🏭 Casting Defect Prediction: 주조 불량 예측과 경보
-> 개인 프로젝트 &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/casting-defect-prediction)
+> **2026.11 ~ 2026.12** &nbsp;·&nbsp; 개인 프로젝트 &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/casting-defect-prediction)
 
 주조 공정 기록 73,612건으로 제품이 불량일 확률을 예측하고, 위험하면 경보를 띄웁니다.
 
@@ -40,7 +40,7 @@
 ---
 
 ### 🔥 Furnace Insight: 고로 센서 점검과 쇳물 규소 추정
-> **2026.12** &nbsp;·&nbsp; 개인 프로젝트 &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/furnace-insight)
+> **2026.11 ~ 2026.12** &nbsp;·&nbsp; 개인 프로젝트 &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/furnace-insight)
 
 고로(쇳물을 만드는 로)의 센서 기록으로 쇳물 속 규소 함량을 추정하고, 믿기 어려운 추정은 보류합니다.
 
@@ -53,7 +53,7 @@
 ---
 
 ### ⚙️ Bearing Failure Signs: 베어링 고장 전 진동 변화 분석
-> **2026.12** &nbsp;·&nbsp; 개인 프로젝트 &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/bearing-failure-signs)
+> **2026.11 ~ 2026.12** &nbsp;·&nbsp; 개인 프로젝트 &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/bearing-failure-signs)
 
 베어링이 고장 날 때까지 돌린 NASA 공개 진동 기록으로, 손으로 미리 느낄 수 있었는지 따져 봤습니다.
 
@@ -66,7 +66,7 @@
 ---
 
 ### 🧪 Tennessee Eastman: 현장을 반영하는 데이터 분석
-> **2026.12** &nbsp;·&nbsp; 5인 팀(대표) &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/tennessee-eastman-analysis)
+> **2026.12 ~ 진행 중** &nbsp;·&nbsp; 5인 팀(대표) &nbsp;·&nbsp; [저장소 →](https://github.com/seokkies/tennessee-eastman-analysis)
 
 화학 공정 시뮬레이터로 모의 공장을 돌려, 8시간 안에 멈출지 예측했습니다.
 
